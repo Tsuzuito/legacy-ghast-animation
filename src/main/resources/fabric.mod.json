@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "legacy-ghast-animation",
+	"version": "${version}",
+	"name": "Legacy Ghast Animation",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/legacy-ghast-animation/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tsuzuito.legacyghastanimation.LegacyGhastAnimation"
+		],
+		"client": [
+			"net.tsuzuito.legacyghastanimation.client.LegacyGhastAnimationClient"
+		]
+	},
+	"mixins": [
+		"legacy-ghast-animation.mixins.json",
+		{
+			"config": "legacy-ghast-animation.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
