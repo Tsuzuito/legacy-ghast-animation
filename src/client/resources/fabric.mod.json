@@ -3,34 +3,33 @@
 	"id": "legacy-ghast-animation",
 	"version": "${version}",
 	"name": "Legacy Ghast Animation",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Restores the Ghast charge animation to how it was in Minecraft Java 1.2.5 and before",
 	"authors": [
-		"Me!"
+		"Tsuzuito"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/Tsuzuito",
+		"sources": "https://github.com/Tsuzuito/legacy-ghast-animation"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/legacy-ghast-animation/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.tsuzuito.legacyghastanimation.LegacyGhastAnimation"
+
 		],
 		"client": [
 			"net.tsuzuito.legacyghastanimation.client.LegacyGhastAnimationClient"
 		]
 	},
 	"mixins": [
-		"legacy-ghast-animation.mixins.json",
 		{
 			"config": "legacy-ghast-animation.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
+		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"

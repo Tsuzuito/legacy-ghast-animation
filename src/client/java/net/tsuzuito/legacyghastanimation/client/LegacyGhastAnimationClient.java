@@ -1,7 +1,6 @@
 package net.tsuzuito.legacyghastanimation.client;
 
 import net.fabricmc.api.ClientModInitializer;
-import net.tsuzuito.legacyghastanimation.client.mixin.GhastLegacyAnimationMixin;
 
 public class LegacyGhastAnimationClient implements ClientModInitializer {
 	@Override

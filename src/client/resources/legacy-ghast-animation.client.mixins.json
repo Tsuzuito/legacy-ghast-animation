@@ -3,12 +3,19 @@
 	"package": "net.tsuzuito.legacyghastanimation.client.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"ExampleClientMixin"
+		"GhastAnimationMixin",
+		"LivingEntityTickMixin",
+		"GhastRenderStateMixin",
+		"GhastRendererMixin",
+		"LivingEntityRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
 	},
 	"overwrites": {
 		"requireAnnotations": true
-	}
+	},
+	"mixins": [
+
+	]
 }
