@@ -28,7 +28,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Build mod
-        run: ./gradlew build
+        run: bash ./gradlew build
 
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
