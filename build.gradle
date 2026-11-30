@@ -3,6 +3,8 @@ plugins {
 	id 'maven-publish'
 }
 
+version = project.mod_version
+
 repositories {
 	// Add repositories to retrieve artifacts from in here.
 	// You should only use this when depending on other mods because
@@ -31,12 +33,11 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
 
-processResources {
-	def version = project.version
-	inputs.property "version", version
+processClientResources {
+	inputs.property "version", project.version
 
 	filesMatching("fabric.mod.json") {
-		expand "version": version
+		expand "version": inputs.properties.version
 	}
 }
 
