@@ -1,4 +1,4 @@
-package net.tsuzuito.legacyghastanimation.client.animation;
+package net.tsuzuito.legacyghastanimation.animation;
 
 public interface GhastAnimationAccess {
 

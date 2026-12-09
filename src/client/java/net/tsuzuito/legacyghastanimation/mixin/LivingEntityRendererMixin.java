@@ -1,11 +1,11 @@
-package net.tsuzuito.legacyghastanimation.client.mixin;
+package net.tsuzuito.legacyghastanimation.mixin;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.state.GhastRenderState;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 
-import net.tsuzuito.legacyghastanimation.client.animation.GhastRenderStateAccess;
+import net.tsuzuito.legacyghastanimation.animation.GhastRenderStateAccess;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

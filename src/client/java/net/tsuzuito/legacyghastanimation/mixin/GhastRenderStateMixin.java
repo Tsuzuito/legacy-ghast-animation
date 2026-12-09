@@ -1,7 +1,7 @@
-package net.tsuzuito.legacyghastanimation.client.mixin;
+package net.tsuzuito.legacyghastanimation.mixin;
 
 import net.minecraft.client.renderer.entity.state.GhastRenderState;
-import net.tsuzuito.legacyghastanimation.client.animation.GhastRenderStateAccess;
+import net.tsuzuito.legacyghastanimation.animation.GhastRenderStateAccess;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;

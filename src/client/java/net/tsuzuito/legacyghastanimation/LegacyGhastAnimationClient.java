@@ -1,4 +1,4 @@
-package net.tsuzuito.legacyghastanimation.client;
+package net.tsuzuito.legacyghastanimation;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.minecraft.resources.Identifier;

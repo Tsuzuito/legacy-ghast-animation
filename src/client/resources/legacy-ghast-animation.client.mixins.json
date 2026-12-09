@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "net.tsuzuito.legacyghastanimation.client.mixin",
+	"package": "net.tsuzuito.legacyghastanimation.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"GhastAnimationMixin",

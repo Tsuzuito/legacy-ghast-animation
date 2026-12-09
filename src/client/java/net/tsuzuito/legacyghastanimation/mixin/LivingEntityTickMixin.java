@@ -1,9 +1,9 @@
-package net.tsuzuito.legacyghastanimation.client.mixin;
+package net.tsuzuito.legacyghastanimation.mixin;
 
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.monster.Ghast;
 
-import net.tsuzuito.legacyghastanimation.client.animation.GhastAnimationAccess;
+import net.tsuzuito.legacyghastanimation.animation.GhastAnimationAccess;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

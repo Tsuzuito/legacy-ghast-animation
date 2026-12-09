@@ -19,7 +19,7 @@
 
 		],
 		"client": [
-			"net.tsuzuito.legacyghastanimation.client.LegacyGhastAnimationClient"
+			"net.tsuzuito.legacyghastanimation.LegacyGhastAnimationClient"
 		]
 	},
 	"mixins": [
